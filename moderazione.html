@@ -499,7 +499,7 @@
     } catch (e) { if (!e.accesso) messaggio("Operazione non riuscita: " + (e.message || e), true); bloccaBarra(false); return; }
     const stato = PASSATO[esito];
     s.coda.splice(s.pos, 1); delete s.cache[id]; s.cur = null;
-    const testo = m === "modifiche" && esito === "approva" ? "Modifica approvata: sarà applicata entro 10 minuti."
+    const testo = m === "modifiche" && esito === "approva" ? "Modifica approvata: sarà applicata entro un'ora."
                 : (m === "nuove" ? "Proposta " : m === "voci" ? "Voce " : "Richiesta ") + stato + ".";
     messaggio(testo, false, {
       testo: "Ripristina", fn: async () => {
