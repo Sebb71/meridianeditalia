@@ -7,6 +7,7 @@
   var VOCI = [
     ["Home", "index.html"],
     ["Il progetto", "il-progetto.html"],
+    ["Scegli un comune", "scegli-comune.html"],
     ["Inserisci la tua meridiana", "inserisci.html"],
     ["Modifica la tua meridiana", "modifica.html"],
     ["Istruzioni per fotografare una meridiana", "fotografare.html"],

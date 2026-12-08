@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scegli un comune – Meridiane d'Italia</title>
+  <meta name="description" content="Cerca un comune per nome o sceglilo dall'elenco dei comuni con meridiane catalogate.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://sebb71.github.io/meridianeditalia/scegli-comune.html">
+  <meta name="theme-color" content="#e8d7bd">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Meridiane d'Italia">
+  <meta property="og:title" content="Scegli un comune – Meridiane d'Italia">
+  <meta property="og:description" content="I comuni con meridiane catalogate.">
+  <meta property="og:url" content="https://sebb71.github.io/meridianeditalia/scegli-comune.html">
+  <!--GC--><script data-goatcounter="https://meridianeditalia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!--/GC-->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <!--INTESTAZIONE--><header class="topbar">
+    <a class="brand" href="index.html" aria-label="Vai alla home di Meridiane d'Italia">
+      <img class="brand-icon" src="img/logo.svg" alt="" width="44" height="44">
+      <span class="brand-text">
+        <strong>Meridiane d'Italia</strong>
+        <small>Catalogo culturale emozionale</small>
+      </span>
+    </a>
+  </header><!--/INTESTAZIONE-->
+
+  <main>
+    <a class="back" href="index.html">← Meridiane d'Italia</a>
+    <h1 class="page-title">Scegli un comune</h1>
+    <p class="muted">Compaiono solo i comuni con meridiane catalogate.</p>
+    <noscript><p class="muted">Per vedere l'elenco è necessario attivare JavaScript.</p></noscript>
+
+    <label for="search" class="eyebrow browse-label">CERCA PER NOME</label>
+    <input id="search" type="search" autocomplete="off" autocapitalize="words" enterkeyhint="go"
+           placeholder="Scrivi il nome del comune…" aria-controls="elenco">
+    <p id="esito" class="muted browse-label" role="status">Caricamento…</p>
+    <div id="elenco"></div>
+  </main>
+
+  <!--PIEDE--><footer>
+    <p class="foot-links"><span id="form-link-foot" hidden><a href="inserisci.html">Inserisci la tua meridiana</a> · </span><a href="il-progetto.html">Il progetto</a> · <a href="privacy.html">Informativa privacy</a><span id="map-reset-sep" hidden> · </span><button type="button" id="map-reset" class="link-btn" hidden>Disattiva la mappa (revoca il consenso)</button></p>
+    <p class="foot-copy"><span id="footer-copy">© 2026 Sebb71</span> · Meridiane d'Italia — le fotografie appartengono ai rispettivi autori, indicati accanto a ciascuna foto. Riproduzione vietata senza il consenso degli autori. Confini dei comuni: ISTAT.</p>
+  </footer><!--/PIEDE-->
+  <script src="scegli-comune.js"></script>
+  <script src="menu.js" defer></script>
+</body>
+</html>
