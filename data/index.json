@@ -1,6 +1,6 @@
 {
- "totale": 8,
- "aggiornato": "2026-12-03",
+ "totale": 9,
+ "aggiornato": "2026-12-05",
  "copyright_sito": "© 2026 Sebb71",
  "comuni": [
   {
@@ -35,6 +35,17 @@
    "n": 1,
    "lat": 45.34653,
    "lon": 10.60514
+  },
+  {
+   "key": "Lonato del Garda (BS)",
+   "slug": "lonato-del-garda-bs",
+   "nome": "Lonato del Garda",
+   "sigla": "BS",
+   "provincia": "Brescia",
+   "regione": "Lombardia",
+   "n": 1,
+   "lat": 45.44256,
+   "lon": 10.49991
   },
   {
    "key": "Montichiari (BS)",
